@@ -6,7 +6,7 @@
 
 # InfluenceMe
 
-### Mobile-first UGC marketplace for brands, creators, and agencies
+### Mobile-first UGC marketplace for brands, creators, and agencies WIP
 
 **A full-stack product showcase focused on marketplace workflows, domain modeling, mobile UX, typed contracts, and scalable product architecture.**
 
